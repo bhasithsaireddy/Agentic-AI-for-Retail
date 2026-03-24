@@ -204,16 +204,6 @@ AgenticRetailAI demonstrates a production-grade, AI-first approach to e-commerce
 
 ---
 
-## 👨‍💻 Authors
-
-| Name | Details |
-|---|---|
-| **Vishnu** | B.Tech / MCA — Computer Science |
-| **Institution** | *[Your College Name]* |
-| **Date** | January 2026 |
-
----
-
 ## 📄 License
 
 This project is developed for **academic and educational purposes only**.  
@@ -221,10 +211,8 @@ It is not intended for commercial use.
 All third-party libraries and APIs used are subject to their respective licenses.
 
 ```
-Academic Use License — © 2026 Vishnu. All rights reserved.
+Academic Use License — © 2026. All rights reserved.
 Unauthorized commercial use is strictly prohibited.
 ```
 
 ---
-
-> *Built with ❤️ using Python, React, Groq AI, and PostgreSQL*
