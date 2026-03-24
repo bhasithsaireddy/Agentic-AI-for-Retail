@@ -1,0 +1,61 @@
+.filter-sidebar {
+  width: 240px; flex-shrink: 0; padding: 0;
+  align-self: flex-start; position: sticky; top: 80px;
+}
+.filter-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 16px; border-bottom: 1px solid var(--border-light);
+}
+.filter-title { font-size: 15px; font-weight: 700; color: var(--text-primary); }
+.filter-clear-btn {
+  font-size: 12px; color: var(--primary); font-weight: 600;
+  cursor: pointer; background: none; border: none; padding: 0;
+}
+.filter-clear-btn:hover { text-decoration: underline; }
+.filter-count { padding: 8px 16px 0; font-size: 12px; color: var(--text-secondary); }
+
+.filter-section {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+.filter-section:last-child { border-bottom: none; }
+.filter-section-title {
+  font-size: 13px; font-weight: 700; color: var(--text-primary);
+  margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.3px;
+}
+
+.filter-options { display: flex; flex-direction: column; gap: 6px; }
+.filter-option {
+  display: flex; align-items: center; gap: 8px; cursor: pointer;
+  padding: 6px 8px; border-radius: var(--radius-sm);
+  transition: background 0.15s;
+}
+.filter-option:hover { background: var(--bg-light); }
+.filter-option.active { background: var(--primary-light); }
+.filter-option input[type="radio"] { accent-color: var(--primary); cursor: pointer; }
+.filter-option-label {
+  font-size: 13px; color: var(--text-primary); cursor: pointer;
+  display: flex; align-items: center; gap: 4px;
+}
+.filter-option.active .filter-option-label { color: var(--primary); font-weight: 600; }
+
+/* Rating option */
+.rating-option { display: flex; align-items: center; gap: 6px; }
+.stars-display { display: flex; gap: 1px; }
+
+/* Custom price */
+.filter-custom-price { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
+.custom-price-inputs {
+  display: flex; align-items: center; gap: 6px;
+}
+.custom-price-input {
+  flex: 1; padding: 7px 8px; border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm); font-size: 13px; outline: none; min-width: 0;
+}
+.custom-price-input:focus { border-color: var(--primary); }
+
+@media (max-width: 900px) {
+  .filter-sidebar {
+    width: 100%; position: static;
+  }
+}

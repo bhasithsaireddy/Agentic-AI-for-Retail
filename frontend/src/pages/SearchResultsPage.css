@@ -1,0 +1,94 @@
+.search-results-page { padding: 16px 0 48px; }
+
+.search-results-header {
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-light);
+}
+.search-results-title { font-size: 16px; color: var(--text-secondary); }
+.search-query { color: var(--primary); font-weight: 700; font-size: 17px; }
+.searching-text { color: var(--text-muted); }
+.error-text { color: var(--red); }
+
+/* No results */
+.no-results-box {
+  max-width: 440px; margin: 32px auto;
+  padding: 48px 32px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+}
+.no-results-box h2 { font-size: 22px; font-weight: 700; }
+.no-results-box p { color: var(--text-secondary); }
+.search-tips {
+  list-style: none; margin: 8px 0 0;
+  text-align: left; align-self: stretch; max-width: 260px;
+}
+.search-tips li { font-size: 14px; color: var(--text-secondary); padding: 4px 0; }
+.search-tips li::before { content: '✓ '; color: var(--green); }
+.no-results-actions { display: flex; gap: 12px; margin-top: 8px; flex-wrap: wrap; justify-content: center; }
+
+/* Layout */
+.search-layout { display: flex; gap: 20px; align-items: flex-start; }
+.search-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+
+/* Toolbar */
+.search-toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 16px; flex-wrap: wrap; gap: 10px;
+}
+.filter-toggle-btn {
+  display: none; align-items: center; gap: 6px;
+  padding: 8px 14px; border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm); background: var(--bg-white);
+  font-size: 14px; cursor: pointer; font-weight: 500;
+  transition: all 0.15s; color: var(--text-primary);
+}
+.filter-toggle-btn:hover { background: var(--primary-light); border-color: var(--primary); color: var(--primary); }
+.filter-badge {
+  background: var(--primary); color: white;
+  border-radius: 50%; width: 18px; height: 18px;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700;
+}
+.toolbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.view-toggle { display: flex; border: 1.5px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+.view-btn { padding: 7px 12px; background: none; border: none; cursor: pointer; font-size: 16px; transition: background 0.15s; color: var(--text-secondary); }
+.view-btn.active { background: var(--primary-light); color: var(--primary); }
+.sort-select, .per-page-select {
+  padding: 8px 10px; border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm); font-size: 13px;
+  background: var(--bg-white); color: var(--text-primary);
+  cursor: pointer;
+}
+.sort-select:focus, .per-page-select:focus { border-color: var(--primary); outline: none; }
+
+/* Active filters */
+.active-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.filter-pill {
+  display: flex; align-items: center; gap: 6px;
+  padding: 4px 10px; background: var(--primary-light);
+  border: 1px solid var(--primary); border-radius: 20px;
+  font-size: 13px; color: var(--primary); font-weight: 500;
+}
+.filter-pill button { background: none; border: none; cursor: pointer; color: var(--primary); font-size: 12px; padding: 0; line-height: 1; }
+.filter-pill button:hover { color: var(--red); }
+.clear-filters-link { background: none; border: none; color: var(--red); font-size: 13px; cursor: pointer; font-weight: 600; }
+.clear-filters-link:hover { text-decoration: underline; }
+
+/* Products grid/list */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+.products-list { display: flex; flex-direction: column; gap: 12px; }
+
+.skeleton-card { height: 320px; border-radius: var(--radius-md); }
+
+@media (max-width: 900px) {
+  .filter-toggle-btn { display: flex; }
+}
+@media (max-width: 600px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .toolbar-right { gap: 6px; }
+  .per-page-select { display: none; }
+}

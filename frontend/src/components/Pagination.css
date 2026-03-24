@@ -1,0 +1,15 @@
+.pagination {
+  display: flex; align-items: center; justify-content: center;
+  gap: 6px; padding: 24px 0; flex-wrap: wrap;
+}
+.page-btn {
+  min-width: 36px; height: 36px; padding: 0 10px;
+  border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--bg-white); font-size: 13px; font-weight: 500;
+  color: var(--text-primary); cursor: pointer; transition: all 0.15s;
+}
+.page-btn:hover:not(:disabled) { background: var(--primary-light); color: var(--primary); border-color: var(--primary); }
+.page-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 700; }
+.page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.page-nav { padding: 0 14px; font-size: 12px; font-weight: 600; }
+.page-ellipsis { padding: 0 4px; color: var(--text-muted); font-size: 14px; }
